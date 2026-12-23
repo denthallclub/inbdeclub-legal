@@ -10,18 +10,20 @@
 <header>
   <div class="brand"><a href="../">INBDE Club</a></div>
   <h1>Privacy Policy</h1>
-  <div class="meta">Last updated: 31 August 2026</div>
+  <div class="meta">Last updated: 23 December 2026</div>
 </header>
 
 <section>
   <h2>In short</h2>
   <p>INBDE Club needs an account, because your progress follows you between
   devices. What we hold is an account identifier, the e-mail address you signed
-  in with, and your study record — answers, flashcard schedules, mock exam
-  attempts. We do not sell it, we do not use it for advertising, and there is
+  in with, the details you give when you register, your study record — answers,
+  flashcard schedules, mock exam attempts — and anything you choose to share
+  with the community. We do not sell it, we do not use it for advertising, and there is
   no advertising SDK in the app.</p>
-  <p>We do not ask for, and have no way to receive, patient information or
-  health data about you.</p>
+  <p>We do not ask for health data about you or for patient information. Do not
+  enter information about a real patient anywhere in the app, including in
+  flashcards you write.</p>
 </section>
 
 <section>
@@ -33,6 +35,22 @@
   <p>Passwords for e-mail sign-in are held by Firebase Authentication, not by
   us: we never see them and cannot read them. If you use Sign in with Apple and
   choose to hide your e-mail, we only ever see Apple's relay address.</p>
+  <p>If you register with an e-mail address, the form also asks for:</p>
+  <ul>
+    <li><strong>Your name</strong></li>
+    <li><strong>Your educational status</strong> — for example dental student
+    or internationally trained dentist</li>
+    <li><strong>A phone number</strong>, only if you want to give one. It is
+    not used to sign in and is not shown to other members</li>
+    <li><strong>A username</strong>, only if you want one. You need it to share
+    a deck, and can also pick it at that point</li>
+  </ul>
+  <p>We also record when you approved the Explicit Consent Form and accepted
+  the terms, and which version of the form you saw.</p>
+  <p>Usernames are unique, so the app has to be able to check whether one is
+  taken. That check works without signing in, and its answer includes the
+  account identifier behind the name, but not your name, e-mail address or
+  phone number.</p>
 </section>
 
 <section>
@@ -45,11 +63,35 @@
     <li>Flashcard review history and the schedule derived from it</li>
     <li>Study sessions and mock exam attempts, including scores</li>
     <li>Daily activity totals, used for the streak and the dashboard</li>
-    <li>Flashcard decks you write yourself, including their cards</li>
+    <li>The flashcard decks you create: their names and descriptions</li>
   </ul>
-  <p>Only you can read that area. It is not shared with other candidates, and
-  it is not used to build a profile of you for anything other than the app's
+  <p>The cards you write yourself are at present kept only on the device you
+  wrote them on, unless you share the deck. They do not move to a new device.
+  Stars you put on cards also stay on the device.</p>
+  <p>Other members cannot read your area. It is not used to build a profile of you for anything other than the app's
   own analysis of what you should study next.</p>
+</section>
+
+<section>
+  <h2>What you share with the community</h2>
+  <p>Nothing you write is shared unless you share it. When you share a deck,
+  we store a copy of its title, description, topic and cards, together with
+  your username, your account identifier and the time you shared it. Every
+  signed-in member can see and download it. Your name, e-mail address, phone
+  number and study record are not part of it.</p>
+  <p>Shared decks are checked automatically for links, offensive words and
+  missing content before they appear, and we may read a deck that is
+  reported.</p>
+  <p>You can stop sharing a deck from the same screen, which deletes our shared
+  copy. Members who already added it to their device keep the copy they have.
+  A deck that has been hidden or removed for breaking the rules cannot be
+  withdrawn from the app; write to us, or delete your account, to have it
+  deleted.</p>
+  <p>If you report a deck, we store which deck, the reason, the time and your
+  account identifier. The author is not told who reported it. If you block a
+  member, we store their username and account identifier in your own area, and
+  they are not told. If we stop an account from sharing, we keep its account
+  identifier on a list so that the decision holds.</p>
 </section>
 
 <section>
@@ -92,22 +134,30 @@
 
 <section>
   <h2>How long we keep it</h2>
-  <p>Your study record is kept while the account exists, because that is what
-  the account is for. Crash and analytics data expire on Firebase's own
+  <p>Your registration details and study record are kept while the account
+  exists, because that is what the account is for. A shared deck is kept until
+  you stop sharing it or delete your account. Crash and analytics data expire on Firebase's own
   retention schedule.</p>
 </section>
 
 <section>
   <h2>Deleting your account</h2>
   <p>In the app: <strong>Settings &rarr; Account &rarr; Delete account</strong>.
-  It removes the account, the study record synced under it, and the copy held
-  on that device. It cannot be undone, and it does not cancel a subscription —
+  It removes the account, your registration details, your username, the study
+  record synced under it, the decks you shared, the reports you filed, and the
+  copy held on that device. It cannot be undone, and it does not cancel a subscription —
   that is cancelled in the App Store or Google Play account that bought it.</p>
+  <p>What deletion does not reach: copies of a shared deck that other members
+  already added to their devices, your username in the block list of a member
+  who blocked you, and, if we had stopped the account from sharing, its account
+  identifier. Purchase records stay with the store and with RevenueCat.</p>
   <p>If you can no longer sign in, write to
   <a href="mailto:denthallclub@gmail.com">denthallclub@gmail.com</a> from the
   address you signed up with and we will do it for you.</p>
   <p>You can also ask us for a copy of what is stored under your account, or
-  ask us to correct it.</p>
+  ask us to correct it. You can withdraw the consent you gave when you
+  registered at any time; because the account cannot work without this data,
+  that means deleting the account.</p>
 </section>
 
 <section>

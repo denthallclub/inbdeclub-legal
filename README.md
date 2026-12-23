@@ -14,5 +14,5 @@ them, so the paths must not move. `.nojekyll` is there so GitHub serves the
 files as they are rather than running them through Jekyll.
 
 The claims in the privacy policy track what the app actually does — the account
-providers, the collections it syncs, RevenueCat, Crashlytics, Analytics and App
+providers, the registration form, the collections it syncs, community decks, RevenueCat, Crashlytics, Analytics and App
 Check. Change the app's data flows and this page changes with them.

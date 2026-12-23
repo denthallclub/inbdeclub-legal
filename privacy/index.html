@@ -58,11 +58,9 @@
     <li>Flashcard review history and the schedule derived from it</li>
     <li>Study sessions and mock exam attempts, including scores</li>
     <li>Daily activity totals, used for the streak and the dashboard</li>
-    <li>The flashcard decks you create: their names and descriptions</li>
+    <li>The flashcard decks you create and the cards you write in them</li>
+    <li>Questions you mark and cards you star</li>
   </ul>
-  <p>The cards you write yourself are at present kept only on the device you
-  wrote them on, unless you share the deck. They do not move to a new device.
-  Stars you put on cards also stay on the device.</p>
   <p>Other members cannot read your area. It is not used to build a profile of you for anything other than the app's
   own analysis of what you should study next.</p>
 </section>
@@ -109,13 +107,12 @@
 
 <section>
   <h2>Diagnostics</h2>
-  <p>The app uses Firebase Crashlytics and Firebase Analytics.</p>
-  <p>Crashlytics sends a report when the app crashes: device model, operating
-  system version, app version and the stack trace. Analytics records which
-  screens are opened and a small number of app events, with a pseudonymous
-  identifier that Firebase generates for the installation. Both are used to
-  find bugs and to see which parts of the app are actually used. Neither
-  carries your questions, your answers or your flashcards.</p>
+  <p>The app uses Firebase Crashlytics.
+  It sends a report when the app crashes, or when something it does in the
+  background fails, such as syncing: device model, operating system version,
+  app version, the error and where in the app it happened. It is used to find
+  bugs. It does not carry your questions, your answers or your flashcards. The
+  app contains no usage analytics.</p>
   <p>Firebase App Check also runs, which asks Apple or Google to confirm the
   request came from a genuine copy of the app. It reports on the app, not on
   you.</p>
@@ -131,7 +128,7 @@
   <h2>How long we keep it</h2>
   <p>Your registration details and study record are kept while the account
   exists, because that is what the account is for. A shared deck is kept until
-  you stop sharing it or delete your account. Crash and analytics data expire on Firebase's own
+  you stop sharing it or delete your account. Crash reports expire on Firebase's own
   retention schedule.</p>
 </section>
 
